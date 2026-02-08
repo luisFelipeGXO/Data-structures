@@ -1,0 +1,65 @@
+---
+Data Science training
+Data structures
+---
+Vectors
+```{r}
+X <- c(1,2,3,4,5,6)
+X
+X[1]
+X[1] <- 10
+X[1]
+```
+Other vector types
+```{r}
+Y <- c("a","b","c","d")
+Y
+Z <- c(1L,2L,3L)
+Z
+class(Z)
+```
+Matrices
+```{r}
+VADeaths
+#column names
+colnames(VADeaths)
+#row names
+rownames(VADeaths)
+```
+Matrices
+```{r}
+#only column 1
+VADeaths[,1]
+#only row 1
+VADeaths[1,]
+#row 1 to 3
+VADeaths[1:3,]
+VADeaths[c(1,3,5),]
+```
+Data Frame
+```{r}
+longley
+#work as a matrice
+longley[,1:3]
+#acess column with $
+longley$Unemployed
+#or name
+longley['Unemployed']
+```
+Listas
+```{r}
+ability.cov
+#accessing elements
+ability.cov$cov
+ability.cov[1]
+#checking that they are different objects
+class( ability.cov$cov)
+class( ability.cov$center)
+#accessing element inside the matrice
+ability.cov$cov[,1:3]
+```
+Factors
+```{r}
+state.region
+```
+
